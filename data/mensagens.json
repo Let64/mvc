@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "usuario": "letícia",
+    "texto": "olá",
+    "data": "2026-12-01T18:38:37.764Z"
+  },
+  {
+    "id": 2,
+    "usuario": "letícia",
+    "texto": "olá2",
+    "data": "2026-12-01T18:38:59.604Z"
+  },
+  {
+    "id": 3,
+    "usuario": "letícia",
+    "texto": "olá2",
+    "data": "2026-12-01T19:15:52.711Z"
+  }
+]
